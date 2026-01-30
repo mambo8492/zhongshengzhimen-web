@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>众生之门</title>
+    <link rel="stylesheet" href="css/background.css">
+    <link rel="stylesheet" href="css/loginvideo.css">
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="css/custom-input.css">
+    <link rel="stylesheet" href="css/error-message.css">
+</head>
+<body>
+    <video id="bg-video" src="assets/video/loginvideo.mp4" autoplay muted playsinline aria-label="背景视频" preload="auto"></video>
+
+    <form class="login-form" role="form" aria-label="登录表单">
+        <div class="rounded-rectangle" id="animated-rectangle" aria-live="polite">
+            <div class="square" aria-label="标识符">ID</div>
+            <div class="input-container">
+                <input type="text" id="textInput" class="centered-input" maxlength="20" autocomplete="off" placeholder=" " aria-label="请输入ID" aria-describedby="inputPlaceholder errorMessage">
+                <div class="placeholder-text" id="inputPlaceholder" aria-hidden="true"></div>
+            </div>
+            <div id="errorMessage" class="error-message" aria-live="assertive" aria-atomic="true">ID长度不能超过6个字</div>
+        </div>
+    </form>
+
+    <script src="js/custom-input.js"></script>
+    <script src="js/animation1.js"></script>
+    <script src="js/banpip.js"></script>
+</body>
+</html>

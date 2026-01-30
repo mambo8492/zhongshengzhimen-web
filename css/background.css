@@ -1,0 +1,23 @@
+* {
+    margin: 0;
+    padding: 0;
+    user-select: none;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000;
+    font-family: 'MainFont', Arial, sans-serif;
+    overflow: hidden;
+}
+
+input,
+textarea {
+    user-select: auto;
+}
+
+@media screen and (max-width: 768px) {
+    body {
+        overflow: auto;
+    }
+}
